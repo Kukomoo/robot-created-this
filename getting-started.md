@@ -1,10 +1,10 @@
-# Robot Created this
+Robot Created this
 
-> Hello World Robo is here !!
+Hello World Robo is here !!
 
----
+--
 
-## 💡 What is this file?
+What is this file?
 
 This is a **Markdown file** — a simple way to write formatted notes that any AI (ChatGPT, Claude, Gemini, etc.) can read and understand.
 
@@ -12,10 +12,9 @@ You can copy the content of any file in this vault and paste it directly into an
 
 ---
 
-## ✏️ How to write in Markdown (it's easy!)
+#✏️ How to write in Markdown (it's easy!)
 
-### Headings
-Use `#` symbols to create titles. More `#` = smaller heading.
+ symbols to create titles. More `#` = smaller heading.
 
 ### Bold and italic
 **This text is bold** and *this text is italic*
